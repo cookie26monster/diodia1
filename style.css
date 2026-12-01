@@ -208,7 +208,7 @@ footer a {
 }
 
 footer a:hover {
-    color: #870ff7 !important;
+    color: #240146 !important;
     text-decoration: underline !important;
 }
 @media (min-width: 769px) {
@@ -234,11 +234,23 @@ body {
   min-height: 100vh;
 }
 
+.bottom-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.myBtn {
+  margin-left: 10px;
+  text-decoration: none;
+}
+
 .image-link {
   position: absolute;
   bottom: 30px;
   right: 30px;
   text-align: center;
+  text-decoration: none;
   width: fit-content;
 }
 
