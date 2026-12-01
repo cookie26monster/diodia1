@@ -266,7 +266,8 @@ body {
   margin-top: 4px;
   margin-bottom: 2px;
   font-size: 9.5px;
-  color: #240146;
+  color: #000000;
+  text-decoration: none;
   transition: font-size 0.3s ease;
 }
 
